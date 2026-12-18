@@ -1,17 +1,17 @@
 <!-- ─────────────────────────  HEADER  ───────────────────────── -->
 <div align="center">
 
-<a href="https://nocturnalcoders.dev">
+<a href="https://tolie.space">
   <img src="./assets/night-coder.svg" alt="NocturnalCoders: a night coder and his cat above the Singapore skyline" width="100%" />
 </a>
 
-<a href="https://nocturnalcoders.dev">
+<a href="https://tolie.space">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=8AB4FF&center=true&vCenter=true&width=640&lines=Senior+Backend+Engineer+%26+Tech+Lead;Based+in+Singapore+%F0%9F%87%B8%F0%9F%87%AC;Full-stack+builder+%E2%80%94+Java+%C2%B7+Go+%C2%B7+TypeScript;Shipping+AI+agents%2C+bots+%26+Web3+experiments;Coding+through+the+night+%F0%9F%8C%99" alt="Typing intro" />
 </a>
 
 <br/>
 
-<a href="https://nocturnalcoders.dev"><img src="https://img.shields.io/badge/Portfolio-nocturnalcoders.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=8ab4ff&labelColor=1a1b4b" alt="Portfolio" /></a>
+<a href="https://tolie.space"><img src="https://img.shields.io/badge/Portfolio-nocturnalcoders.dev-0b1020?style=for-the-badge&logo=googlechrome&logoColor=8ab4ff&labelColor=1a1b4b" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/christianto-lie/"><img src="https://img.shields.io/badge/LinkedIn-Christianto%20Lie-0b1020?style=for-the-badge&logo=linkedin&logoColor=8ab4ff&labelColor=1a1b4b" alt="LinkedIn" /></a>
 <a href="https://codepen.io/nocturnalcoders"><img src="https://img.shields.io/badge/CodePen-nocturnalcoders-0b1020?style=for-the-badge&logo=codepen&logoColor=8ab4ff&labelColor=1a1b4b" alt="CodePen" /></a>
 <a href="https://twitter.com/nocturnalcoders"><img src="https://img.shields.io/badge/X-@nocturnalcoders-0b1020?style=for-the-badge&logo=x&logoColor=8ab4ff&labelColor=1a1b4b" alt="X" /></a>
@@ -156,7 +156,7 @@ I design and build **high-performance, scalable applications** with solid system
 
 ### 🌌 &nbsp;Still awake? Let’s build something.
 
-<a href="https://nocturnalcoders.dev"><b>nocturnalcoders.dev</b></a>
+<a href="https://tolie.space"><b>tolie.space</b></a>
 &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/christianto-lie/"><b>LinkedIn</b></a>
 
